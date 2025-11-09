@@ -1,9 +1,9 @@
-baseURL = "https://saasify-demo.chaoming.li/"
-title = "Saasify"
-defaultContentLanguage = "en"
+baseURL = "https://bouletstrategies.ca/"
+title = "Boulet Stratégies TI"
+defaultContentLanguage = "fr"
 
 # Theme Config
-theme = "../.."
+theme = "saasify"
 
 # Enable emoji support
 enableEmoji = true
@@ -21,48 +21,39 @@ paginate = 6
 paginatePath = "page"
 
 [params]
-  description = ""
-  author = "Chaoming Li"
+  description = "Direction technologique fractionnée pour PME québécoises ambitieuses. Christian Boulet débloque vos projets tech paralysés et livre des résultats d'affaires mesurables."
+  author = "Christian Boulet"
   logo = "/images/logo.svg"
   # Google Analytics ID (e.g., "G-XXXXXXXXXX")
   # googleAnalytics = "G-XXXXXXXXXX"
-  
+
   # Global CTA Configuration
   [params.cta]
     enable = true
-    title = "Ready to Build Your SaaS Website?"
-    description = "Join companies already using our theme to create beautiful, high-performance websites."
-    gradient_from = "#2563eb"  # Indigo-600
-    gradient_to = "#7c3aed"    # Purple-600
-    gradient_angle = 30
+    title = "Prêt à Débloquer Vos Projets Tech ?"
+    description = "Discutons franchement de vos blocages actuels et explorons si un Fractional CTO peut accélérer vos ambitions."
+    gradient_from = "#2563eb"  # Blue-600
+    gradient_to = "#1e40af"    # Blue-800
+    gradient_angle = 135
     [params.cta.primary_button]
-      text = "Get Started Free"
-      url = "/get-started"
+      text = "Réserver sur Calendly"
+      url = "https://calendly.com/christian-bouletstrategies"
     [params.cta.secondary_button]
-      text = "Book Demo"
-      url = "/demo"
+      text = "Voir Mes Services"
+      url = "/services"
   
   # Social Media Links
   [params.social]
-    linkedin = "https://linkedin.com/in/chaomingli"
-    twitter = "https://twitter.com/lichaoming"
-    bluesky = "https://bsky.app/profile/bsky.app"
-    youtube = "https://youtube.com/@chaomingli"
-    facebook = "https://facebook.com/lichaoming"
-    instagram = "https://instagram.com/lichaoming"
-    github = "https://github.com/chaoming"
-    telegram = "https://t.me/yourchannel"
-    discord = "https://discord.gg/yourinvite"
-    slack = "https://yourteam.slack.com"
-    medium = "https://medium.com/@yourhandle"
-    dribbble = "https://dribbble.com/yourprofile"
-    behance = "https://behance.net/yourprofile"
+    linkedin = "https://linkedin.com/in/christianboulet"
+    # twitter = ""
+    # github = ""
+    # youtube = ""
   
   # Footer Configuration
   [params.footer]
-    column_1_title = "Features"
-    column_2_title = "COMPANY"
-    column_3_title = "LEGAL"
+    column_1_title = "SERVICES"
+    column_2_title = "ENTREPRISE"
+    column_3_title = "LÉGAL"
   
   [params.header]
     # Header background and border styles (optional)
@@ -92,15 +83,15 @@ paginatePath = "page"
     
     # Button configuration
     [params.header.buttons]
-      # Sign In button
+      # Contact button
       [params.header.buttons.signIn]
-        text = "Sign in"
-        url = "/signin"
-      
-      # Get Started button
+        text = "Contact"
+        url = "/contact"
+
+      # Réserver button
       [params.header.buttons.getStarted]
-        text = "Get Started"
-        url = "/get-started"
+        text = "Réserver 30 Min"
+        url = "https://calendly.com/christian-bouletstrategies"
 
   # Blog configuration
   [params.blog]
@@ -192,67 +183,60 @@ paginatePath = "page"
 # Navigation Menu
 [menu]
   [[menu.main]]
-    name = "Features"
+    name = "Services"
+    url = "/services"
     weight = 1
-    [menu.main.params]
-      has_submenu = true
-      submenu = [
-        { name = "Performance", url = "/features/performance/" },
-        { name = "Design System", url = "/features/design-system/" },
-        { name = "Developer Experience", url = "/features/developer-experience/" }
-      ]
   [[menu.main]]
-    name = "Pricing"
-    url = "/pricing"
+    name = "Tarifs"
+    url = "/tarifs"
     weight = 2
   [[menu.main]]
-    name = "Blog"
-    url = "/blog"
+    name = "À Propos"
+    url = "/apropos"
     weight = 3
   [[menu.main]]
-    name = "Company"
+    name = "Contact"
+    url = "/contact"
     weight = 4
-    [menu.main.params]
-      has_submenu = true
-      submenu = [
-        { name = "About Us", url = "/company/" },
-        { name = "Careers", url = "/careers/" }
-      ]
 
   # Footer Column 1 Menu
   [[menu.footer_column_1]]
-    name = "Performance"
-    url = "/features/performance/"
+    name = "Stratégie Tech"
+    url = "/services#strategie"
     weight = 1
   [[menu.footer_column_1]]
-    name = "Design System"
-    url = "/features/design-system/"
+    name = "Transformation"
+    url = "/services#transformation"
     weight = 2
   [[menu.footer_column_1]]
-    name = "Developer Experience"
-    url = "/features/developer-experience/"
+    name = "Équipes"
+    url = "/services#equipes"
     weight = 3
+  [[menu.footer_column_1]]
+    name = "Innovation"
+    url = "/services#innovation"
+    weight = 4
 
   # Footer Column 2 Menu
   [[menu.footer_column_2]]
-    name = "Blog"
-    url = "/blog"
+    name = "À Propos"
+    url = "/apropos"
     weight = 1
   [[menu.footer_column_2]]
-    name = "About Us"
-    url = "/company"
+    name = "Tarifs"
+    url = "/tarifs"
     weight = 2
   [[menu.footer_column_2]]
-    name = "Careers"
-    url = "/careers"
+    name = "Contact"
+    url = "/contact"
     weight = 3
 
   # Footer Column 3 Menu
   [[menu.footer_column_3]]
-    name = "License"
-    url = "/license"
+    name = "Confidentialité"
+    url = "/confidentialite"
     weight = 1
   [[menu.footer_column_3]]
-    name = "Privacy Policy"
-    url = "/privacy"
+    name = "Conditions"
+    url = "/conditions"
     weight = 2

@@ -3,6 +3,7 @@ module.exports = {
   content: [
     "../layouts/**/*.html",
     "./layouts/**/*.html",
+    "./themes/saasify/layouts/**/*.html",
     "./content/**/*.{html,md}"
   ],
   theme: {

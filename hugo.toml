@@ -1,6 +1,7 @@
 baseURL = "https://bouletstrategies.ca/"
 title = "Boulet Stratégies TI"
 defaultContentLanguage = "fr"
+languageCode = "fr-CA"
 
 # Theme Config
 theme = "saasify"

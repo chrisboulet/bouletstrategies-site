@@ -1,0 +1,118 @@
+{{ define "main" }}
+{{ $rdv := .Site.Params.cta.primary_button.url }}
+<main id="contenu" class="accueil">
+
+  {{/* Hero : un titre, une phrase, une action. L'image est une ambiance générée, déclarée comme telle. */}}
+  <section class="acc-hero" aria-labelledby="acc-titre">
+    <div class="container acc-hero-grille">
+      <div class="acc-hero-texte">
+        <h1 id="acc-titre" class="acc-h1">Je débloque vos projets tech.</h1>
+        <p class="acc-lead">Direction technologique fractionnée et accompagnement IA pour les PME québécoises.</p>
+        <div class="acc-actions">
+          <a class="acc-btn" href="{{ $rdv }}">Réserver 30 minutes</a>
+          <a class="acc-lien" href="/services">Voir les services</a>
+        </div>
+      </div>
+      <figure class="acc-figure acc-figure-hero">
+        <img src="/images/accueil/hero-bureau.webp" width="1376" height="768" fetchpriority="high"
+             alt="Un bureau lumineux avec des tables en bois, des ordinateurs portables fermés et un tableau blanc couvert de papillons adhésifs, devant une fenêtre ouverte sur la neige.">
+        <figcaption>Illustration générée par IA, pas une photo de nos bureaux.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  {{/* Constat : du texte posé sur de l'espace, sans cartes. Reprend les irritants déjà nommés sur le site, sans chiffres. */}}
+  <section class="acc-section" aria-labelledby="acc-constat">
+    <div class="container">
+      <h2 id="acc-constat" class="acc-h2">Ce qui bloque, d'habitude</h2>
+      <p class="acc-constat">
+        Un projet qui traîne depuis des mois. Un budget qui grimpe sans résultat tangible. Des consultants qui parlent technique plutôt qu'affaires. Une équipe TI qui attend une direction.
+      </p>
+      <p class="acc-suite">Si ça vous ressemble, c'est le genre de situation où j'interviens.</p>
+    </div>
+  </section>
+
+  {{/* Services : liste avec filets (pas de grille de cartes). */}}
+  <section class="acc-section acc-surface" aria-labelledby="acc-services">
+    <div class="container acc-services-grille">
+      <div class="acc-services-intro">
+        <h2 id="acc-services" class="acc-h2">Ce que je fais pour votre PME</h2>
+      </div>
+      <dl class="acc-liste">
+        <div class="acc-rangee">
+          <dt>Stratégie TI</dt>
+          <dd>Une feuille de route claire, des fournisseurs évalués sans complaisance et des dépenses qui servent vos objectifs d'affaires. Aussi la diligence technique avant une acquisition.</dd>
+        </div>
+        <div class="acc-rangee">
+          <dt>Transformation numérique</dt>
+          <dd>Automatisation, migrations cloud ou ERP, réduction de la dette technique : je supervise pour que le projet se rende au bout.</dd>
+        </div>
+        <div class="acc-rangee">
+          <dt>Analyse de maturité IA</dt>
+          <dd>Un portrait honnête de l'endroit où vous en êtes avec l'IA, de ce qui vaut la peine d'être essayé en premier et de ce qui peut attendre.</dd>
+        </div>
+        <div class="acc-rangee">
+          <dt>Formation et coaching IA</dt>
+          <dd>Vos gestionnaires apprennent à bâtir leurs propres outils avec l'IA, sur des cas concrets de votre entreprise.</dd>
+        </div>
+        <div class="acc-rangee">
+          <dt>Mise en production sécuritaire</dt>
+          <dd>Un gestionnaire a bâti un outil qui fonctionne. Je le revois, je le sécurise et je le déploie, sans repartir de zéro.</dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+  {{/* Façon de travailler : texte repris de la page À propos (options, risques, coûts, recommandation). */}}
+  <section class="acc-section" aria-labelledby="acc-facon">
+    <div class="container acc-facon-grille">
+      <figure class="acc-figure acc-figure-atelier">
+        <img src="/images/accueil/atelier-travail.webp" width="1376" height="768" loading="lazy"
+             alt="Un établi d'atelier où des outils et des pièces métalliques sont alignés sur un tapis noir, devant des étagères de bacs de rangement et une fenêtre enneigée.">
+        <figcaption>Illustration générée par IA, pas un atelier de client.</figcaption>
+      </figure>
+      <div class="acc-facon-texte">
+        <h2 id="acc-facon" class="acc-h2">Direct, sans jargon</h2>
+        <p>Je vous présente les options, les risques, les coûts et ma recommandation. Vous décidez demain matin.</p>
+        <p>Si je ne peux pas vous aider, je vous le dis.</p>
+      </div>
+      {{/* À FOURNIR PAR CHRISTIAN : un cas client réel et anonymisé (le problème, ce qui a été fait, le résultat), avec autorisation écrite. Tant qu'il manque, aucune section n'est affichée. */}}
+      {{/* À FOURNIR PAR CHRISTIAN : une photo réelle de lui (portrait ou en rencontre) pour accompagner ce texte. */}}
+    </div>
+  </section>
+
+  {{/* Formats : rangées, tirées de l'accueil actuel. Aucune tarification affichée. */}}
+  <section class="acc-section acc-surface" aria-labelledby="acc-formats">
+    <div class="container">
+      <h2 id="acc-formats" class="acc-h2">Trois façons de travailler ensemble</h2>
+      <dl class="acc-liste acc-formats">
+        <div class="acc-rangee">
+          <dt>Éclaireur</dt>
+          <dd>Un audit ou une évaluation ciblée, par exemple avant une acquisition. Un bon point de départ pour essayer le modèle fractionné.</dd>
+        </div>
+        <div class="acc-rangee">
+          <dt>Architecte</dt>
+          <dd>15 heures par mois. Une relation continue et un budget TI prévisible.</dd>
+        </div>
+        <div class="acc-rangee">
+          <dt>Partenaire</dt>
+          <dd>Un jour par semaine. Votre VP TI aux comités de direction, avec une connaissance intime de l'entreprise.</dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+  {{/* Fermeture : un seul moment sur fond foncé. */}}
+  <section class="acc-fin" aria-labelledby="acc-fin">
+    <div class="container acc-fin-contenu">
+      <h2 id="acc-fin" class="acc-h2">Parlons de ce qui bloque chez vous</h2>
+      <p>Première rencontre de 30 minutes, sans engagement. Basé à Québec, en français.</p>
+      <div class="acc-actions">
+        <a class="acc-btn acc-btn-clair" href="{{ $rdv }}">Réserver 30 minutes</a>
+        <a class="acc-lien acc-lien-clair" href="mailto:christian@bouletstrategies.ca">christian@bouletstrategies.ca</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+{{ end }}
